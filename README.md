@@ -1,5 +1,10 @@
 DotNet.GitlabCodeQualityBuildLogger
 ===
+
+<p align="center">
+    <img width="1024" src="./.github/images/banner.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/DotNet.GitlabCodeQualityBuildLogger?label=version)](https://github.com/timo-reymann/DotNet.GitlabCodeQualityBuildLogger/releases)
 [![NuGet Version](https://img.shields.io/nuget/v/GitlabCodeQualityBuildLogger.Tool?label=GitlabCodeQualityBuildLogger.Tool)](https://www.nuget.org/packages/GitlabCodeQualityBuildLogger.Tool/)
@@ -11,11 +16,8 @@ DotNet.GitlabCodeQualityBuildLogger
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_DotNet.GitlabCodeQualityBuildLogger&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_DotNet.GitlabCodeQualityBuildLogger)
 
 <p align="center">
-    <img width="1024" src="./.github/images/banner.png">
-    <br />
     An MSBuild logger that outputs build warnings and errors in <a href="https://docs.gitlab.com/ee/ci/testing/code_quality.html#implement-a-custom-tool">GitLab Code Quality report format</a>.
 </p>
-
 
 ## Background
 
