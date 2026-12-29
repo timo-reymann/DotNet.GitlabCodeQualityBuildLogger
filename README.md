@@ -15,9 +15,7 @@ DotNet.GitlabCodeQualityBuildLogger
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_DotNet.GitlabCodeQualityBuildLogger&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_DotNet.GitlabCodeQualityBuildLogger)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_DotNet.GitlabCodeQualityBuildLogger&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_DotNet.GitlabCodeQualityBuildLogger)
 
-<p align="center">
-    An MSBuild logger that outputs build warnings and errors in <a href="https://docs.gitlab.com/ee/ci/testing/code_quality.html#implement-a-custom-tool">GitLab Code Quality report format</a>.
-</p>
+An MSBuild logger that outputs build warnings and errors in <a href="https://docs.gitlab.com/ee/ci/testing/code_quality.html#implement-a-custom-tool">GitLab Code Quality report format</a>.
 
 ## Background
 
